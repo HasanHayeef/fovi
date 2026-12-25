@@ -1,0 +1,29 @@
+/* fovi's look lives in the Astryx theme: src/themes/fovi/foviTheme.js */
+@import '@fontsource-variable/geist/wght.css';
+@import '@fontsource/hedvig-letters-serif/latin-400.css';
+@import '@fontsource/hedvig-letters-serif/latin-ext-400.css';
+@import '@astryxdesign/core/reset.css';
+@import '@astryxdesign/core/astryx.css';
+@import './themes/fovi/fovi.css';
+
+/* fovi is light-only for now, whatever the device setting */
+:root { color-scheme: light; }
+body { font-variant-numeric: tabular-nums; }
+
+.serif { font-family: var(--font-family-heading); }
+.figure { width: 100%; --hairline-plate: var(--color-background-card); --hairline-hi: var(--color-text-accent); --hairline-edge: var(--color-text-primary); --hairline-mid: var(--color-border-control); --hairline-lo: var(--color-border); }
+
+/* Banner without a photo: a plain colour with the corner marks of a viewfinder */
+.cover { position: relative; }
+.cover-marks::after {
+  --m: rgb(255 255 255 / 0.55);
+  content: '';
+  position: absolute;
+  inset: 12px;
+  background:
+    linear-gradient(var(--m) 0 0) 0 0 / 14px 1px, linear-gradient(var(--m) 0 0) 0 0 / 1px 14px,
+    linear-gradient(var(--m) 0 0) 100% 0 / 14px 1px, linear-gradient(var(--m) 0 0) 100% 0 / 1px 14px,
+    linear-gradient(var(--m) 0 0) 0 100% / 14px 1px, linear-gradient(var(--m) 0 0) 0 100% / 1px 14px,
+    linear-gradient(var(--m) 0 0) 100% 100% / 14px 1px, linear-gradient(var(--m) 0 0) 100% 100% / 1px 14px;
+  background-repeat: no-repeat;
+}

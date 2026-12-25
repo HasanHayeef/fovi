@@ -1,0 +1,30 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "fovi-frontend",
+      "runtimeExecutable": "/usr/local/bin/npm",
+      "runtimeArgs": [
+        "run",
+        "dev",
+        "--prefix",
+        "/Users/hayeef/Desktop/fovi/frontend",
+        "--",
+        "--port",
+        "5173",
+        "--strictPort"
+      ],
+      "port": 5173
+    },
+    {
+      "name": "fovi-backend",
+      "runtimeExecutable": "/Users/hayeef/Desktop/fovi/backend/venv/bin/python",
+      "runtimeArgs": [
+        "/Users/hayeef/Desktop/fovi/backend/manage.py",
+        "runserver",
+        "8000"
+      ],
+      "port": 8000
+    }
+  ]
+}
